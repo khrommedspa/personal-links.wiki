@@ -355,20 +355,6 @@ https://khrommedspaflorida.com/mounjaro-face-ozempic-face-a-complete-treatment-g
 
 </div><br /></b><!--EndFragment-->
 </body>
-</html>https://firtka.if.ua/blog/view/khrom-dermatology-medspa-visokoklasnii-medichnii-spa-tsentr-u-floridi
-[https://zhzh.info/publ/75-2-0-27096](https://zhzh.info/publ/75-1-0-27096)
-[https://interfax.com.ua/news/promo/2025229.html](https://interfax.com.ua/news/promo/1025119.html)
-[https://www.ukrlib.com.ua/pub/article.php?articleid=3202](https://www.ukrlib.com.ua/pub/article.php?articleid=3101)
-https://mukachevo.net/news/radiesse-ta-bbl-shcho-ochikuvaty-do-i-pislia-protsedur-z-khrom-dermatology_6268749.html
-[https://companies.at.ua/news/khrom_dermatology_medspa_wellness_uspeshnyj_centr_dermatologii_v_juzhnoj_floride/2024-20-32-8672](https://companies.at.ua/news/khrom_dermatology_medspa_wellness_uspeshnyj_centr_dermatologii_v_juzhnoj_floride/2024-10-31-8671)
-https://pravda.if.ua/khrom-dermatology-medspa-wellness-uspishnyj-czentr-dermatologiyi-v-pivdennij-florydi/
-[https://interfax.com.ua/news/promo/2024395.html](https://interfax.com.ua/news/promo/1024395.html)
-https://www.ukrlib.com.ua/pub/article.php?articleid=3098
-[https://gazeta.ua/ru/articles/promotion/_khrom-dermatology-medspa-vo-floride-vysokie-tehnologii-dlya-krasoty-i-zdorovya-kozhi/2298006](https://gazeta.ua/ru/articles/promotion/_khrom-dermatology-medspa-vo-floride-vysokie-tehnologii-dlya-krasoty-i-zdorovya-kozhi/1198006)
-[https://www.dialog.ua/health/304223_2730409780](https://www.dialog.ua/health/304113_1730409780)
-[https://life.dialog.ua/304234_2730466423,](https://life.dialog.ua/304134_1730466413,)
-[https://www.dialog.ua/science/303227_2728865776](https://www.dialog.ua/science/303117_1728865776)
-https://khrommedspaflorida.com/mounjaro-face-ozempic-face-a-complete-treatment-guide/
 
 
 https://www.facebook.com/KhromMedSpaFlorida/
